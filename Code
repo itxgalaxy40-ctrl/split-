@@ -1,0 +1,4 @@
+user = input("Enter your sentence: ")
+words = user.split()
+for word in words:
+    print(len(word))
